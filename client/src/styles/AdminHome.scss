@@ -1,0 +1,15 @@
+@import "./global/Colors.scss";
+@import "./global/globalMixins.scss";
+
+.admin-links-container {
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+
+    .single {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 100px;
+    }
+}

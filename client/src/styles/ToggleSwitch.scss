@@ -1,0 +1,18 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.switch-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+
+    .switch { 
+        font-size: 25px;
+    }
+    .switch-label {
+        color: $pearl-blue;
+        font-weight: 550;
+        font-size: 1.2rem;
+        font-weight: 650;
+    }
+}

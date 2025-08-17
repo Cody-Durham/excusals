@@ -1,0 +1,27 @@
+@import "./global/Colors.scss";
+@import "./global/globalMixins.scss";
+
+.text-group {
+    label {
+        font-size: 1.05rem;
+        font-weight: 600;
+    }
+
+    .text-textarea {
+        border: 2px solid $grey2;
+        @include borderRadius(7px);
+        width: 100%;
+        min-height: 150px;
+        color: $grey3a;
+        padding: 15px 30px;
+    }
+
+    .spaces-left {
+        border: 1px solid $grey2;
+        @include borderRadius(5px);
+        background: white;
+        width: 200px;
+        color: $grey3a;
+        padding-left: 10px;
+    }
+}

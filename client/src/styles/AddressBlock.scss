@@ -1,0 +1,47 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.addressBlock-background {
+    background: $grey4;
+    @include borderRadius(10px);
+    width: 550px;
+    padding: 10px 40px;
+    color: white;
+    max-height: 150px;
+    
+    .address-block-label {
+        font-size: 1.05rem;
+        font-weight: 550;
+    }
+    .email-container {
+        display: flex;
+        align-items: center;
+
+        .email-label {
+            font-size: .95rem;
+            color: white;
+            font-weight: 600;
+        }
+        .email {
+            color: white;
+            padding-left: 10px;
+            font-size: .85rem;
+            font-weight: 510;
+        }
+    }
+    .address-container {
+        display: flex;
+
+        .address-label {
+            font-size: .95rem;
+            color: white;
+            font-weight: 600;
+        }
+        .address {
+            color: white;
+            padding-left: 10px;
+            font-size: .85rem;
+            font-weight: 510;
+        }
+    }
+}

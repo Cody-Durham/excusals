@@ -1,0 +1,8 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.simple-save-block-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}

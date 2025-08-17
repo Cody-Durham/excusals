@@ -1,0 +1,113 @@
+@import "../../styles/global/Colors";
+@import "../../styles/global/globalMixins";
+* {
+    font-family: "Montserrat", sans-serif !important;
+}
+// screen reader accessibility hidden!
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border: 0;
+  }
+
+// This is used for "bolding" text in chrome
+body {
+    -webkit-font-smoothing: antialiased;
+}
+hr {
+    height: 1px;
+    background: $grey4a;
+    border: none;
+}
+.dob-label{
+    margin-top: 20px;
+}
+.disabledColor {
+    background: rgb(227, 227, 227);
+    opacity: .6;
+    color: black;
+    font-weight: 600;
+}
+
+.gutter-80 {
+    max-width: 1800px;
+    padding: 20px 9px;
+    margin: 0 auto;
+    width: 80%;
+}
+.gutter-90 {
+    max-width: 1800px;
+    padding: 20px 9px;
+    margin: 0 auto;
+    width: 90%;
+}
+.gutter-95 {
+    padding: 20px 9px;
+    margin: 0 auto;
+    width: 95%;
+    margin-top: -10px;
+}
+
+.grade-gutter-90 {
+    max-width: 1800px;
+    margin: 0 auto;
+    width: 90%;
+    .will-be {
+        text-decoration: underline;
+    }
+    .bold {
+        font-weight: 650;
+    }
+}
+.link-color {
+    color: $pearl-blue
+}
+.READ-child {
+    margin-left: 30px;
+
+}
+.out-of-bounds-container {
+    display: flex;
+    flex-direction: row;
+    height: 500px;
+    justify-content: center;
+    width: 100%;
+    .out-of-bounds {
+        @include borderRadius(10px);
+        @include shadow();
+        align-items: center;
+        background: $grey1;
+        border: 2px solid $grey2;
+        display: flex;
+        flex-direction: column;
+        height: 50%;
+        padding: 50px;
+        width: 80%;
+    }
+    hr {
+        color: $grey4a;
+        width: 90%;
+    }
+}
+.top-label {
+    color: $dk-blue;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: none;
+}
+.top-label-secondary-text {
+    color: $dk-blue;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+.yellow-box {
+    @include borderRadius(4px);
+    background: $important;
+    padding: 3px 10px;
+    font-weight: 600;
+}

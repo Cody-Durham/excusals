@@ -1,0 +1,62 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.manage-overall-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .new-assessment-button {
+        display: flex;
+        justify-content: flex-end;
+        max-width: 1600px;
+        position: relative;
+        top: 55px;
+    }
+    
+    .manage-card-container {
+        @include borderRadius(10px);
+        background: $grey0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        max-width: 1400px;
+        padding: 70px 0;
+        margin-top: -20px;
+
+        height: 900px;
+        contain: content;
+        overflow-y: auto;
+    
+    }
+}
+
+.sticky-background {
+    @include borderRadius(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: $grey0;
+    position: relative;
+    top: 50px;
+    height: 70px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.view-more-container {
+    .view-more-title {
+        font-weight: 600;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .view-more-action {
+        // border: 2px solid red;
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+        margin-bottom: 10px;
+    }
+}

@@ -1,0 +1,445 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.button-with-status-container {
+  display: flex
+}
+.status-on-button {
+  position: relative;
+  bottom: 10px;
+  right: 20px
+}
+
+.action-button-reg {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 20px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  
+  .action-button-reg-ghost {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    border: 1px solid $pearl-blue;
+    background: white;
+    color: $pearl-blue;
+    height: 30px;
+    transition: 0.2s ease;
+    padding: 0px 20px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue;
+      color: white;
+      border: none;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+
+.action-button-80 {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    width: 80px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+.action-button-100 {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    width: 100px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-150 {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    width: 150px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-200 {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    width: 200px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-delete {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $red;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    width: 250px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-delete-100 {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $red;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    width: 100px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-small-trashCan {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 20px;
+    transition: 0.1s ease;
+    width: 40px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-cancel {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $grey2;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 20px;
+    margin: 0 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $grey3;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-hide-dropdown {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+
+    border: none;
+    background: $pearl-blue;
+    background: $grey2;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 20px;
+    margin: 0 10px;
+    width: 100%;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .51;
+      cursor: not-allowed;
+    }
+  };
+  .action-button-birthdate-reset {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 20px;
+    width: 200px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .51;
+      cursor: not-allowed;
+    }
+  };
+
+  .action-button-reason {
+    @include borderRadius(3px);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 20px;
+    margin: 0 10px;
+  };
+  .select-button-icon {
+    display: flex;
+    align-items: center;
+  }
+
+  .action-button-admin {
+    @include borderRadius(3px);
+    cursor: pointer;
+    border: none;
+    background: $dashboard-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 7px;
+    font-weight: 600;
+    font-size: .85em;
+    margin-top: 10px;
+    transition: 0.1s ease-in-out;
+
+    &:hover {
+      padding-left: 30px;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+
+  .back-to-admin-home {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    min-width: 260px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+  };
+  .action-button-admin-SacDac-permissions {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 20px;
+    margin-top: 20px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  }
+
+  .action-button-trash {
+    @include borderRadius(3px);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    background: none;
+    border: none;
+    height: 20px;
+    transition: 0.1s ease;
+    padding: 12px 2px;
+    margin: 0 auto;
+
+    &:hover {
+      transform: scale(1.05);
+      border: 2px solid $pearl-blue;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+
+
+  .action-button-opt-out-locations {
+    @include borderRadius(3px);
+    @include shadow();
+    cursor: pointer;
+    border: none;
+    background: $pearl-blue;
+    color: white;
+    height: 30px;
+    transition: 0.1s ease;
+    padding: 0px 10px;
+    margin: 0 10px;
+    font-size: 14px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $pearl-blue-hover;
+    }
+    &:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+  };
+
+  .close-x-icon-button {
+    @include borderRadius(30px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25px;
+    width: 25px;
+    border: none;
+    padding: 3px;
+    position: relative;
+    bottom: 20px;
+    right: 20px;
+    color: $grey3;
+    background: white;
+    border: 2px solid $grey3;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  @media only screen and (max-width: 1190px) {
+    .action-button-opt-out-locations {
+      font-size: 12px;
+    } 
+  }
+ 
+  @media only screen and (max-width: 1085px) {
+    .action-button-opt-out-locations {
+      width: 160px;
+      padding: 5px;
+      height: 45px;
+    } 
+  }
+  
+  @media only screen and (max-width: 1080px) {
+    .action-button-reason {
+      font-size: 0.7rem;
+      padding: 0px 8px;
+    }
+  }

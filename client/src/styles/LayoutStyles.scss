@@ -1,0 +1,81 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.one {
+    display: flex;
+    flex-direction: column;
+    font-size: .9rem;
+    max-width: 300px;
+}
+
+.two {
+    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    font-size: .9rem;
+    max-width: 600px;
+}
+
+.three {
+    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    font-size: .9rem;
+    max-width: 900px;
+}
+
+.four {
+    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    font-size: .9rem;
+    max-width: 1200px;
+}
+
+.offer-card-container {
+    display: flex;
+}
+
+.offer-container {
+    display: flex;
+
+    .offer {
+        background: $grey1;
+        @include borderRadius(10px);
+        color: $dk-blue;
+        padding: 20px 30px;
+        margin: 0 10px;
+        width: fit-content;
+
+        .description-header {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        span.under {
+            color: $pearl-blue;
+            text-decoration: underline;
+        }
+    }
+
+    .waitlist {
+        background: $grey1;
+        @include borderRadius(10px);
+        color: $dk-blue;
+        padding: 20px 30px;
+        margin: 0 10px;
+        width: fit-content;
+
+        .description-header {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        span.under {
+            color: $red;
+            text-decoration: underline;
+        }
+    }
+}

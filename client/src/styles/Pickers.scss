@@ -1,0 +1,19 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.date-container {
+    .date-width {
+        border: none;
+        @include borderRadius(5px);
+        width: 400px;
+        height: 30px;
+    }
+
+    .date-label {
+        font-weight: 700;
+    }
+    .show-error {
+        color: red;
+        font-weight: 450;
+    }
+}

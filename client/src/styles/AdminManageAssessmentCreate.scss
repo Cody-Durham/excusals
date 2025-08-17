@@ -1,0 +1,175 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.heading-content-container {
+    padding-bottom: 10px;
+    border-bottom: 1px solid $grey2;
+    margin-bottom: 20px;
+
+    .heading-content-left-container{
+        display: flex;
+        justify-content: flex-end;
+        
+        .heading-content-left {
+            margin-right: 20px;
+            width: 30%;
+            word-wrap: break-word;
+            overflow: hidden;
+            font-weight: 500;
+            
+            .assessment-property-title {
+                color: $pearl-blue;
+                font-weight: 550;
+            }
+            .assessment-property-container {
+                display: flex;
+                font-size: 14px;
+                overflow-wrap: break-word;
+
+                .assessment-property-value {
+                    color: $pearl-blue;
+                    margin-left: 10px;
+                    font-weight: 550;
+                }
+            }
+            .is-coAlt {
+                font-size: 16px;
+            }
+        }
+
+        .heading-content-center {
+            border-left: 2px solid $grey2;
+            padding: 5px 25px 0 25px;
+            width: 65%;
+        }
+
+        .heading-content-right {
+            display: flex;
+            align-items: flex-start;
+            border-left: 2px solid $grey2;
+            font-size: 20px;
+            font-weight: 550;
+            color: $pearl-blue;
+            padding-left: 20px;
+            
+            .status-inactive-color {
+                color: $accessibility-red;
+                margin-left: 10px;
+            }
+            .status-active-color {
+                margin-left: 10px;
+            }
+        }
+
+        .heading-content-button {
+            @include borderRadius(5px);
+            background: $pearl-blue;
+            display: flex;
+            justify-content: center;
+            margin-left: 20px;
+
+            button {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                background: none;
+                border: none;
+                min-width: 40px;
+                padding: 5px 0px
+            }
+        }
+    }
+}
+.school-grade-text {
+    color: $pearl-blue;
+    max-width: 1150px;
+}
+.container-above-schools {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1150px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+
+    .button-container {
+        display: flex;
+        align-items: flex-end;
+    }
+
+    .text-above-schools-right {
+        display: flex;
+
+        .filter-results {
+            min-width: 280px;
+            position: relative;
+            left: 45px;
+            align-items: flex-end;
+            color: $pearl-blue;
+            font-weight: 550;
+            input {
+                @include borderRadius(5px);
+                border: none;
+                border: 1px solid $grey2;
+                width: 100%;
+                height: 30px;
+            }
+            span {
+                background: white;
+                position: relative;
+                left: -25px;
+            }
+        }
+        
+    }
+}
+.no-filter-available {
+    @include borderRadius(5px);
+    margin: 0 auto;
+    padding: 10px 70px;
+}
+
+
+ 
+@media only screen and (max-width: 1095px) {
+    .container-above-schools {
+        margin-top: 50px;
+
+        .text-above-schools-right {
+            position: relative;
+            top: -60px;
+            left: -755px;
+        }
+    }
+    .heading-content-left-container{
+            margin-left: -30px;
+
+            .heading-content-left {
+                .assessment-property-title {
+                    font-size: 18px;
+                }
+                .assessment-property-container {
+                    display: flex;
+                    font-size: 12px !important;
+                    overflow-wrap: break-word;
+                }
+                .is-coAlt {
+                    font-size: 14px !important;
+                }
+            }
+
+    }
+    .heading-content-center {
+        font-size: 12px;
+    }
+    .heading-content-right {
+        font-size: 14px !important;
+        margin-right: -30px;
+    }
+    .school-grade-text {
+        h4 {
+            font-size: 22px;    
+        }
+        font-size: 14px;
+    }
+  }

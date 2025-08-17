@@ -1,0 +1,74 @@
+@import "./global/Colors.scss";
+@import "./global/globalMixins.scss";
+
+.checkbox-button {
+    @include borderRadius(50px);
+    background-color: white;
+    border: 1px solid $grey3a;
+    display: flex;
+    padding: 5px 15px;
+    margin: 5px 0;
+    input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        background:white;
+        margin-right: 10px;
+    }
+    input[type="text"] {
+        @include borderRadius(10px);;
+        background: white;
+        border: 1px solid $grey1;
+        height: 25px;
+        padding-left: 10px;
+        min-width: 85%;
+    }
+    input[type="text"].input-warning {
+        background: yellow;
+    }
+    label {
+        font-size: 0.9rem;
+        min-width: 90px;
+    }
+}
+.checkbox-reason {
+    margin: 5px auto;
+    min-width: 300px;
+    width: 45%;
+}
+.checked {
+    background-color: $pearl-blue;
+    border: 1px solid $pearl-blue;
+    display: flex;
+
+    input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        background: $pearl-blue;
+        margin-right: 10px;
+    }
+}
+.checked-kinder {
+    background-color: $pearl-blue !important;
+    border: 1px solid $pearl-blue;
+    display: flex;
+    min-width: 350px;
+    position: relative;
+    label {
+        color: white;
+        font-weight: 500;
+        width: 100%;
+        min-width: 90px;
+    }
+    .priority {
+        bottom: 6px;
+        font-size: 0.8rem;
+        position: absolute;
+        right: 10px;
+    }
+}
+
+#school-choice-other-input {
+    min-width: 75%;
+    width: 400px;
+    contain: content;
+}

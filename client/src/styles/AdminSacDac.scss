@@ -1,0 +1,64 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.overall-search-container {
+    h4 {
+        color: $pearl-blue
+    }
+    p {
+        color: $pearl-blue
+    }
+}
+
+.search-employee-container {
+    @include borderRadius(10px);
+    background: $grey0;
+    padding: 30px;
+    
+    .employee-search {
+        input[type="text"] {
+            @include borderRadius(5px);
+            border: 1px solid $grey2;
+            width: 500px;
+            padding: 4px;
+        }
+    }
+    .input-heading {
+        color: $pearl-blue;
+        font-weight: 600;
+    }
+}
+
+.employee-table-container {
+    margin-top: 60px;
+}
+
+.accordion-parent {
+    color: $pearl-blue;
+
+    .accordion-header > button {
+        background: $grey0;
+        border: 2px solid $important;
+        
+        .accordion-text-container {
+            display: flex;
+            width: 97%;
+            justify-content: space-between;
+            color: $pearl-blue;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+    }
+    .accordion-body {
+        @include borderRadius(10px);
+        @include shadow();
+        background: $grey0;
+
+        .no-locations {
+            margin: 20px 30px;
+            font-size: 16px;
+            color: $pearl-blue;
+        }
+    }
+
+}

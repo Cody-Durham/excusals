@@ -1,0 +1,104 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.page-title > h4 { 
+    color: $pearl-blue;
+    font-weight: 600;
+}
+.page-label-container {
+    height: 55px;
+    padding-right: 20px;
+    color: $pearl-blue;
+    display: flex;
+    justify-content: space-between;
+}
+.address-block-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 0;
+}
+.yellow-stroke {
+    border: 3px solid $important;
+    @include borderRadius(10px);
+}
+.container-title-primary {
+    color: black;
+    font-size: 1.15rem;
+    font-weight: 600;
+    span {
+        @include borderRadius(5px);
+        background: $important;
+        padding: 5px 20px;
+    }
+}
+.container-title-secondary {
+    color: $pearl-blue;
+}
+
+.select-container {
+    display: flex;
+
+    .left-request-container {
+        .request-type-and-date-container {
+            margin-left: 25px;
+            display: flex;
+            flex-direction: column;
+            select {
+                background-color: white;
+                border: none;
+                @include borderRadius(5px);
+                width: 100%;
+                padding: 0.5em 3.5em 0.5em 1em;
+            }
+            .under-label {
+                margin-top: 7px;
+                font-weight: 500;
+                color: $grey3a;
+                margin-left: 10px;
+            }
+        }
+    }
+    .input-heading {
+        color: $pearl-blue;
+        font-weight: 600;
+    }
+
+    .textfield-container {
+        width: 100%;
+        margin-left: 50px;
+        margin-right: 20px;
+    }
+}
+
+.search-student-container {
+    margin-top: 40px;
+}
+.grey-background-container { 
+    @include borderRadius(5px);
+    background: $grey0b;
+    margin-top: 20px;
+    padding: 15px 10px;
+    font-size: .85rem;
+}
+.excusals-outer-container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-left: 15px;
+    max-width: 950px;
+
+}
+.links-container {
+    display: flex;
+    flex-direction: column;
+    padding-left: 15px;
+    li {
+        color: #0000EE; // same as default "link" color
+        a {
+            margin-top: 15px;
+            max-width: 500px;
+            font-weight: 550;
+        }
+    }
+}
+

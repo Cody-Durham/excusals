@@ -1,0 +1,45 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.facet-button-container {
+    display: flex;
+    margin-left: -20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.form-inline {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    
+    .keyword-container {
+        display: flex;
+        width: 875px;
+        margin-bottom: 50px;
+    }
+    input[type="text"] {
+        height: 36px;
+        width: 200px;
+    }
+    .clear-container {
+        @include borderRadius(0 5px 5px 0);
+        background-color: $grey0;
+        border: 1px solid $grey1;
+        contain: content;
+        height: 36px;
+        padding: 0 5px;
+        width: 36px
+    }
+    button.keyword-clear {
+        margin-top: -10px;
+        span {
+            font-size: 1.8rem;
+            margin-left: -5px;
+            z-index: 1200;
+        }
+    }
+}
+.explain-text-container {
+    padding-left: 15px;
+}
